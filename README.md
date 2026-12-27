@@ -1,69 +1,40 @@
-<h1 align="center">Hi 👋, I'm SAHRAOUI Ayoub</h1>
-<h3 align="center">🚀 Full-Stack Engineer | AI & SaaS Builder | System Design Enthusiast</h3>
+<h1 align="center">Ayoub SAHRAOUI</h1>
+<h3 align="center">Full-Stack &amp; QA Automation Engineer | TypeScript · Node.js · NestJS · Flutter · React/Next.js | Selenium · Playwright | AI Integration</h3>
 
-# 💫 About Me:
-🔭 Currently building **AI-powered apps, SaaS platforms & developer tools**  
-🌱 Exploring **LangChain, RAG, AI Agents, Flutter, and Next.js**  
-💡 Passionate about **System Design, Scalable Architectures & AI-first solutions**  
-📱 Creator of multiple apps (📊 Step Tracker, 📝 Quiz Resolver, 🎴 Smart Flashcards, etc.)  
-🌍 Founder of **1BitSolution** → crafting smart business software  
-💬 Ask me about **Full-Stack Development, AI, SaaS, System Design & Dev Tools**  
-⚡ Fun fact: I love mixing **AI + Productivity Tools** to make developers unstoppable  
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayoub-sahraoui-pro/">LinkedIn</a> ·
+  <a href="https://ayoub-sahraoui.me">Portfolio</a> ·
+  <a href="mailto:ayoub.sahraoui.pro@gmail.com">Email</a> ·
+  Marrakech, Morocco · Open to hybrid/remote roles
+</p>
 
----
+## About me
 
-## 🌐 Socials
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/ayoub-sahraoui) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayoub-sahraoui) 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@ayoub-sahraoui) 
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/ayoub-sahraoui)  
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ayoub-sahraoui) 
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@ayoub-sahraoui) 
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://reddit.com/user/ayoub-sahraoui) 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ayoub-sahraoui) 
+Full-Stack & QA Automation Engineer with 4 years of startup and client-project experience, building web, mobile and desktop software from architecture through testing and deployment.
 
----
+My core stack is **TypeScript, Node.js/NestJS, React/Next.js and Flutter/Dart**, with **PostgreSQL, Prisma and Supabase** for data. I also work on **QA automation** with Selenium, Playwright, Vitest and Flutter test, covering UI, API, regression and release validation.
 
-# 💻 Tech Stack
-💡 Skilled in **Frontend, Backend, Mobile & DevOps**, with strong focus on **AI + SaaS**  
+I enjoy working across the whole product: designing APIs and data models, building clean interfaces, automating tests and CI/CD, and integrating AI into practical workflows (LLM APIs, OCR, RAG, LangGraph). I also have hands-on project experience with Java/Spring Boot, Angular MVC and C#/.NET.
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)  
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=Chainlink&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e.svg?style=for-the-badge&logo=OpenCV&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Coolify](https://img.shields.io/badge/Coolify-%23121011.svg?style=for-the-badge&logo=docker&logoColor=white)  
+## Core stack
 
----
+**Backend & web:** TypeScript · Node.js · NestJS · REST · GraphQL · React · Next.js  
+**Mobile:** Flutter · Dart · Android · iOS  
+**Data:** PostgreSQL · Prisma · Supabase  
+**QA automation:** Selenium · Playwright · Vitest · Flutter test · API/UI/regression testing  
+**Delivery:** Docker · Docker Compose · Linux VPS · Coolify · Git/GitHub · CI/CD  
+**AI integration:** OpenAI/Gemini APIs · LangChain/LangGraph · OCR · RAG · document extraction  
+**Secondary experience:** Java · Spring Boot · Angular · C#/.NET · ASP.NET
 
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=ayoub-sahraoui&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ayoub-sahraoui&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayoub-sahraoui&theme=dark&hide_border=false&layout=compact)
+## Selected work
 
----
+- **GeoFleet** — GPS fleet management SaaS with a NestJS REST API, PostgreSQL, Traccar, authentication and a Flutter mobile app; deployed with Docker Compose and Coolify.
+- **Matrix** — FinTech credit-application validation platform built with React, NestJS/Supabase and OCR/vision-LLM extraction, data-integrity checks and risk scoring. Private/client project.
+- **Driftmind** — AI-assisted application builder: visual database modelling, a custom schema language and generated CRUD modules using Next.js, Prisma and LangGraph. Graduation project.
+- **OctoGrab** — browser side-panel automation tool built with React, TypeScript and WXT, with Vitest coverage for workflow compilation, selectors, messaging, timeouts and persistence. [View repository](https://github.com/ayoub-sahraoui/octograb)
+- **Document extraction / RAG** — Python FastAPI/Pydantic document extraction with OCR preprocessing, field verification and tests; Next.js RAG app with Chroma, relevance checks and grounded answers.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayoub-sahraoui&theme=onedark&no-frame=false&margin-w=8)
+## GitHub
 
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ayoub-sahraoui&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=ayoub-sahraoui&icon=0&color=0)](https://visitcount.itsvg.in)
+![Ayoub's GitHub stats](https://github-readme-stats.vercel.app/api?username=ayoub-sahraoui&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayoub-sahraoui&layout=compact&hide_border=true&langs_count=8)
