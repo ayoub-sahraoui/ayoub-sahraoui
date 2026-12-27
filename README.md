@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ayoub-sahraoui-pro/">LinkedIn</a> ·
-  <a href="https://ayoub-sahraoui.me">Portfolio</a> ·
+  <a href="https://ayoub-sahraoui.github.io">Portfolio</a> ·
   <a href="mailto:ayoub.sahraoui.pro@gmail.com">Email</a> ·
   Marrakech, Morocco · Open to hybrid/remote roles
 </p>
