@@ -31,6 +31,7 @@ I enjoy working across the whole product: designing APIs and data models, buildi
 - **GeoFleet** — GPS fleet management SaaS with a NestJS REST API, PostgreSQL, Traccar, authentication and a Flutter mobile app; deployed with Docker Compose and Coolify.
 - **Matrix** — FinTech credit-application validation platform built with React, NestJS/Supabase and OCR/vision-LLM extraction, data-integrity checks and risk scoring. Private/client project.
 - **Driftmind** — AI-assisted application builder: visual database modelling, a custom schema language and generated CRUD modules using Next.js, Prisma and LangGraph. Graduation project.
+- **QA Automation Demo** — self-contained Playwright + TypeScript test suite covering UI, API and regression checks (20 tests), shared fixtures, failure artifacts (traces/screenshots/video) and GitHub Actions CI. [View repository](https://github.com/ayoub-sahraoui/qa-automation-demo)
 - **OctoGrab** — browser side-panel automation tool built with React, TypeScript and WXT, with Vitest coverage for workflow compilation, selectors, messaging, timeouts and persistence. [View repository](https://github.com/ayoub-sahraoui/octograb)
 - **Document extraction / RAG** — Python FastAPI/Pydantic document extraction with OCR preprocessing, field verification and tests; Next.js RAG app with Chroma, relevance checks and grounded answers.
 
